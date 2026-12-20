@@ -1,0 +1,14 @@
+# Local virtual environment and Python cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary checkpoint files
+.ipynb_checkpoints/
+
+# Nutrition CSVs are not committed because the dataset's redistribution license is unknown.
+# Download the original dataset and place the CSV in data/ before running the notebook.
+data/*.csv
+
+# Keep the otherwise-empty data folder in the repository.
+!data/.gitkeep
